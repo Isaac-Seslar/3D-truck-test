@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://bs8utit4iabxh"]
+
+[ext_resource type="PackedScene" uid="uid://j8yg4ymiwye4" path="res://car.tscn" id="1_ig7tw"]
+
+[sub_resource type="ORMMaterial3D" id="ORMMaterial3D_0xm2m"]
+albedo_color = Color(0.4048576, 0.35927773, 0.34634182, 1)
+
+[sub_resource type="ORMMaterial3D" id="ORMMaterial3D_h2yge"]
+
+[node name="Node3D" type="Node3D" unique_id=839390555]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=410691182]
+use_collision = true
+size = Vector3(500, 10, 500)
+material = SubResource("ORMMaterial3D_0xm2m")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=141793158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.0667324, 0)
+use_collision = true
+size = Vector3(20, 0.2, 20)
+material = SubResource("ORMMaterial3D_h2yge")
+
+[node name="Node3D" parent="." unique_id=108551083 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.0758524, 0)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=2002609167]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.9892406, 22)
+use_collision = true
+size = Vector3(20, 0.2, 20)
+material = SubResource("ORMMaterial3D_h2yge")
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=799118911]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.122342, -22.174635)
+use_collision = true
+size = Vector3(20, 0.4, 20)
+material = SubResource("ORMMaterial3D_h2yge")
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="." unique_id=99754963]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 5.237875, 19)
+use_collision = true
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="." unique_id=816186978]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 5.7145824, 19.656261)
+use_collision = true
+
+[node name="CSGCylinder3D3" type="CSGCylinder3D" parent="." unique_id=1121040945]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 6.195302, 20.225594)
+use_collision = true
+
+[node name="CSGCylinder3D4" type="CSGCylinder3D" parent="." unique_id=942021959]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 5.237875, 20.43536)
+use_collision = true
+
+[node name="CSGCylinder3D5" type="CSGCylinder3D" parent="." unique_id=1745718659]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 6.3231134, 20.909935)
+use_collision = true
+
+[node name="CSGCylinder3D6" type="CSGCylinder3D" parent="." unique_id=352535311]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 5.821883, 21.521477)
+use_collision = true
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1340811993]
+transform = Transform3D(0.66971403, 0.24850215, 0.699807, -0.74261904, 0.22410595, 0.6311049, 0, -0.9423498, 0.33462933, 0, 30.428368, 0)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=1518668947]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.735958, 5.2293205, 0)
+use_collision = true
+size = Vector3(20, 0.2, 20)
+material = SubResource("ORMMaterial3D_h2yge")
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="." unique_id=798471652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.387274, 5.399391, -5.856513)
+use_collision = true
+size = Vector3(20, 0.2, 20)
+material = SubResource("ORMMaterial3D_h2yge")
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="." unique_id=212163176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.97935, 5.5726485, -12.965761)
+use_collision = true
+size = Vector3(20, 0.2, 20)
+material = SubResource("ORMMaterial3D_h2yge")
